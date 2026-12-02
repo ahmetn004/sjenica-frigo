@@ -583,7 +583,7 @@ export default function App() {
           <div className="section-head">
             <span className="section-kicker">CENOVNIK RADOVA I SERVISA</span>
             <h2>Katalog usluga i servisa</h2>
-            <p>Izaberite uslugu i pošaljite zahtev direktno na kartici — bez prebacivanja na drugu stranicu</p>
+            <p>Izaberite uslugu i pošaljite zahtev direktno na kartici</p>
           </div>
 
           <div className="services-grid">
@@ -794,7 +794,7 @@ export default function App() {
           <div className="section-head">
             <span className="section-kicker">TU SMO ZA VAS</span>
             <h2>Kontaktirajte nas ili pošaljite upit</h2>
-            <p>Izaberite najbrži način komunikacije — direktni poziv, WhatsApp poruka ili zvanični upit na email</p>
+            <p>Izaberite najbrži način komunikacije. Direktni poziv, WhatsApp poruka ili zvanični upit na email</p>
           </div>
 
           <div className="contact-split-grid">
@@ -850,7 +850,7 @@ export default function App() {
                   rel="noopener noreferrer"
                   className="strip-link insta"
                 >
-                  <InstagramIcon /> Instagram radovi
+                  <InstagramIcon /> Instagram 
                 </a>
                 <a
                   href={SITE_CONFIG.kpUrl}
@@ -858,7 +858,7 @@ export default function App() {
                   rel="noopener noreferrer"
                   className="strip-link kp"
                 >
-                  <KpIcon /> KupujemProdajem oglasi
+                  <KpIcon /> KupujemProdajem 
                 </a>
               </div>
             </div>
@@ -916,7 +916,7 @@ export default function App() {
             <div className="map-header">
               <div>
                 <span className="section-kicker">GDE SE NALAZIMO</span>
-                <h3>Sjenica Frigo — Lokacija i teren</h3>
+                <h3>Lokacija Sjenica Frigo</h3>
                 <p>Sjenica • Terenski rad na celoj teritoriji opštine Sjenica i Peštera</p>
               </div>
               <a
