@@ -1,7 +1,7 @@
 export const SITE_CONFIG = {
   companyName: "Sjenica Frigo",
   // OVDE NALEPI KLJUČ SA WEB3FORMS.COM:
-  web3formsKey: "60e8ca3b-9247-41df-adc9-b705b1144ce4",
+  web3formsKey: "17d8b322-2b6d-4aab-a554-3719ac2e59f9",
 
   // Brojevi telefona (prikaz i poziv)
   phone1Display: "066 106 451",
