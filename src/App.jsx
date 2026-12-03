@@ -8,7 +8,6 @@ import {
   Wrench,
   CheckCircle2,
   X,
-  Menu,
   Send,
   ExternalLink,
   Calculator,
@@ -52,7 +51,6 @@ const SjenicaFrigoLogo = () => (
     src="/slike/sjenicafrigo.jpg"
     alt="Sjenica Frigo logo"
     className="sf-custom-logo"
-    style={{ width: "44px", height: "44px", objectFit: "cover" }}
   />
 );
 
@@ -223,25 +221,6 @@ export default function App() {
 
   return (
     <div className="app-wrapper">
-      {/* TOP BAR */}
-      <div className="top-bar">
-        <div className="container top-bar-inner">
-          <div className="top-bar-left">
-            <span>
-              <MapPin size={13} /> Sjenica i Zlatiborski okrug
-            </span>
-            <span className="hide-mobile">
-              • Radno vreme: Pon–Sub 08:00–20:00
-            </span>
-          </div>
-          <div className="top-bar-right">
-            <a href={SITE_CONFIG.phone1Link}>
-              <Phone size={13} /> {SITE_CONFIG.phone1Display}
-            </a>
-          </div>
-        </div>
-      </div>
-
       {/* HEADER */}
       <header className="site-header">
         <div className="container header-inner">
@@ -251,7 +230,7 @@ export default function App() {
             onClick={() => setMobileMenuOpen(false)}
           >
             <SjenicaFrigoLogo />
-            <div>
+            <div className="brand-text-wrap">
               <span className="brand-title">
                 Sjenica <span className="title-accent">Frigo</span>
               </span>
@@ -280,18 +259,22 @@ export default function App() {
             </a>
 
             <a href={SITE_CONFIG.phone1Link} className="header-call-btn">
-              <Phone size={15} />
+              <Phone size={14} />
               <span>{SITE_CONFIG.phone1Display}</span>
             </a>
 
             <button
               type="button"
-              className="mobile-menu-btn"
+              className={`mobile-menu-btn ${mobileMenuOpen ? "is-open" : ""}`}
               aria-label="Otvori meni"
               aria-expanded={mobileMenuOpen}
               onClick={() => setMobileMenuOpen((prev) => !prev)}
             >
-              {mobileMenuOpen ? <X size={21} /> : <Menu size={21} />}
+              <span className="hamburger-lines" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+              </span>
             </button>
           </div>
         </div>
@@ -299,23 +282,69 @@ export default function App() {
         {mobileMenuOpen && (
           <nav className="mobile-dropdown-nav">
             <a href="#katalog" onClick={() => setMobileMenuOpen(false)}>
-              <Snowflake size={17} /> Katalog inverter klima ({KLIME_DATA.length})
+              <span className="mob-nav-left">
+                <span className="mob-nav-icon">
+                  <Snowflake size={17} />
+                </span>
+                <span>Katalog inverter klima ({KLIME_DATA.length})</span>
+              </span>
+              <ChevronRight size={16} className="mob-nav-arrow" />
             </a>
             <a href="#usluge" onClick={() => setMobileMenuOpen(false)}>
-              <Wrench size={17} /> Usluge montaže i servisa
+              <span className="mob-nav-left">
+                <span className="mob-nav-icon">
+                  <Wrench size={17} />
+                </span>
+                <span>Usluge montaže i servisa</span>
+              </span>
+              <ChevronRight size={16} className="mob-nav-arrow" />
             </a>
             <a href="#kalkulator" onClick={() => setMobileMenuOpen(false)}>
-              <Calculator size={17} /> Kalkulator snage po kvadraturi
+              <span className="mob-nav-left">
+                <span className="mob-nav-icon">
+                  <Calculator size={17} />
+                </span>
+                <span>Kalkulator snage po kvadraturi</span>
+              </span>
+              <ChevronRight size={16} className="mob-nav-arrow" />
             </a>
             <a href="#kontakt" onClick={() => setMobileMenuOpen(false)}>
-              <Phone size={17} /> Direktan kontakt (Telefon / WhatsApp)
+              <span className="mob-nav-left">
+                <span className="mob-nav-icon">
+                  <Phone size={17} />
+                </span>
+                <span>Direktan kontakt (Telefon / WhatsApp)</span>
+              </span>
+              <ChevronRight size={16} className="mob-nav-arrow" />
             </a>
             <a href="#upit-forma" onClick={() => setMobileMenuOpen(false)}>
-              <Mail size={17} /> Pošalji upit na email
+              <span className="mob-nav-left">
+                <span className="mob-nav-icon">
+                  <Mail size={17} />
+                </span>
+                <span>Pošalji upit na email</span>
+              </span>
+              <ChevronRight size={16} className="mob-nav-arrow" />
             </a>
             <a href="#lokacija" onClick={() => setMobileMenuOpen(false)}>
-              <MapPin size={17} /> Lokacija i Google Mapa
+              <span className="mob-nav-left">
+                <span className="mob-nav-icon">
+                  <MapPin size={17} />
+                </span>
+                <span>Lokacija i Google Mapa</span>
+              </span>
+              <ChevronRight size={16} className="mob-nav-arrow" />
             </a>
+
+            <div className="mobile-menu-footer">
+              <a
+                href={SITE_CONFIG.phone1Link}
+                className="mobile-menu-call-cta"
+                onClick={() => setMobileMenuOpen(false)}
+              >
+                <Phone size={16} /> Pozovi odmah: {SITE_CONFIG.phone1Display}
+              </a>
+            </div>
           </nav>
         )}
       </header>
