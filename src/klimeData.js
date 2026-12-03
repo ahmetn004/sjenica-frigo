@@ -9,7 +9,7 @@ export const KLIME_DATA = [
     area: "30 - 50 m²",
     heatingLimit: "Inverter grejanje i na ekstremnim minusima",
     energyClass: "A+++ / A++",
-    price: "62.450 RSD",
+    price: "50.000 RSD",
     images: [
       "/slike/frozzini-x-pro-12k-1.jpg",
       "/slike/frozzini-x-pro-12k-2.jpg",
@@ -37,7 +37,7 @@ export const KLIME_DATA = [
     area: "25 - 45 m²",
     heatingLimit: "Premium Inverter • Grejanje i hlađenje",
     energyClass: "A++ / A+",
-    price: "65.000 RSD",
+    price: "52.000 RSD",
     images: [
       "/slike/frozzini-crna-12k-1.jpg",
       "/slike/frozzini-crna-12k-2.jpg",
@@ -65,7 +65,7 @@ export const KLIME_DATA = [
     area: "45 - 70 m²",
     heatingLimit: "Premium Inverter za velike prostorije",
     energyClass: "A++ / A+",
-    price: "93.000 RSD",
+    price: "76.700 RSD",
     images: [
       "/slike/frozzini-crna-18k-1.jpg",
       "/slike/frozzini-crna-18k-2.jpg",
@@ -93,7 +93,7 @@ export const KLIME_DATA = [
     area: "25 - 45 m²",
     heatingLimit: "Breezeless tehnologija + Wi-Fi",
     energyClass: "A++ / A+",
-    price: "58.500 RSD",
+    price: "43.700 RSD",
     images: [
       "/slike/frozzini-breezeless-12k-1.jpg",
       "/slike/frozzini-breezeless-12k-2.jpg",
@@ -120,7 +120,7 @@ export const KLIME_DATA = [
     area: "45 - 70 m²",
     heatingLimit: "Breezeless tehnologija + Wi-Fi",
     energyClass: "A++ / A+",
-    price: "85.900 RSD",
+    price: "67.300 RSD",
     images: [
       "/slike/frozzini-breezeless-18k-1.jpg",
       "/slike/frozzini-breezeless-18k-2.jpg",
@@ -147,11 +147,11 @@ export const KLIME_DATA = [
     area: "65 - 95 m²",
     heatingLimit: "Maksimalna snaga + Breezeless + Wi-Fi",
     energyClass: "A++ / A+",
-    price: "107.900 RSD",
+    price: "96.800 RSD",
     images: [
-      "/slike/frozzini-breezeless-24k-1.jpg",
-      "/slike/frozzini-breezeless-24k-2.jpg",
-      "/slike/frozzini-breezeless-24k-3.jpg"
+      "/slike/frozzini-breezeless-18k-1.jpg",
+      "/slike/frozzini-breezeless-18k-2.jpg",
+      "/slike/frozzini-breezeless-18k-3.jpg"
     ],
     description:
       "Najjači Breezeless inverter model od 24.000 BTU sa ugrađenim Wi-Fi kontrolerom, namenjen velikim stambenim prostorima, poslovnim objektima, salama i lokalima.",
@@ -174,7 +174,7 @@ export const KLIME_DATA = [
     area: "25 - 45 m²",
     heatingLimit: "Inverter grejanje i hlađenje",
     energyClass: "A++ / A+",
-    price: "57.500 RSD",
+    price: "40.200 RSD",
     images: [
       "/slike/frozzini-pro-ch-12k-1.jpg",
       "/slike/frozzini-pro-ch-12k-2.jpg",
@@ -201,7 +201,7 @@ export const KLIME_DATA = [
     area: "25 - 45 m²",
     heatingLimit: "Inverter • Wi-Fi podrška",
     energyClass: "A++ / A+",
-    price: "56.990 RSD",
+    price: "Cena na upit",
     images: [
       "/slike/frozzini-primera-12k-1.jpg",
       "/slike/frozzini-primera-12k-2.jpg",
@@ -228,7 +228,7 @@ export const KLIME_DATA = [
     area: "45 - 70 m²",
     heatingLimit: "Inverter • Ugrađen Wi-Fi",
     energyClass: "A++ / A+",
-    price: "80.990 RSD",
+    price: "Cena na upit",
     images: [
       "/slike/frozzini-primera-18k-1.jpg",
       "/slike/frozzini-primera-18k-2.jpg",
@@ -251,7 +251,7 @@ export const USLUGE_DATA = [
   {
     id: "ugradnja",
     title: "Profesionalna ugradnja klima uređaja",
-    price: "od 9.000 RSD",
+    price: " 12.000-18.000 RSD",
     desc: "Montaža unutrašnje i spoljašnje jedinice, vakumiranje sistema, izolovane bakarne cevi, nosači i puštanje u rad.",
     badge: "Sa garancijom"
   },
@@ -272,7 +272,7 @@ export const USLUGE_DATA = [
   {
     id: "prodaja-dostava",
     title: "Prodaja klima sa besplatnom dostavom",
-    price: "Besplatno u Sjenici",
+    price: "Besplatno u Zlatiborskom okrugu",
     desc: "Savetovanje pri izboru snage i modela (Frozzini inverter i Breezeless serija), isporuka na adresu u Sjenici i okolnim selima.",
     badge: "Plaćanje po dogovoru"
   }
