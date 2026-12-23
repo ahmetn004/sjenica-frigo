@@ -1138,6 +1138,7 @@ export default function App() {
         <div className="container footer-bottom">
           <span>© {new Date().getFullYear()} Sjenica Frigo</span>
           <span>Sjenica • Prodaja i montaža inverter klima</span>
+          <span>Made by Ahmet</span>
         </div>
       </footer>
 
